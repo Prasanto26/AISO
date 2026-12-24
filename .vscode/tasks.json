@@ -1,0 +1,124 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run AISO Spring Boot",
+			"type": "shell",
+			"command": "powershell.exe",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"Set-Location 'D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend'; .\\mvnw.cmd spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Start AISO Server Direct",
+			"type": "shell",
+			"command": "D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\mvnw.cmd",
+			"args": [
+				"spring-boot:run",
+				"-f",
+				"D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\pom.xml"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Start AISO via CMD",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend && mvnw.cmd spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Start AISO via System CMD",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"cd /d D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend && mvnw.cmd spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Start AISO Absolute",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\mvnw.cmd -f D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\pom.xml spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Start AISO Maven Wrapper",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"C:\\Windows\\System32\\cmd.exe /d /c \"D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\mvnw.cmd -f D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\pom.xml spring-boot:run\""
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Test AISO Project",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\mvnw.cmd -f D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\pom.xml test"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Retest AISO Project",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\mvnw.cmd -f D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\pom.xml test"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Verify AISO Project",
+			"type": "shell",
+			"command": "C:\\Windows\\System32\\cmd.exe",
+			"args": [
+				"/d",
+				"/c",
+				"D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\mvnw.cmd -f D:\\aiso-backend-main\\aiso-backend-main\\aiso-backend\\pom.xml test"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		}
+	]
+}
